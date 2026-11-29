@@ -1,30 +1,14 @@
 vim.pack.add({
-	"https://github.com/ellisonleao/gruvbox.nvim",
-})
-
--- Default options:
-require("gruvbox").setup({
-	terminal_colors = true, -- add neovim terminal colors
-	undercurl = true,
-	underline = true,
-	bold = true,
-	italic = {
-		strings = true,
-		emphasis = true,
-		comments = true,
-		operators = false,
-		folds = true,
+	{
+		src = "https://github.com/rose-pine/neovim",
+		name = "rose-pine",
 	},
-	strikethrough = true,
-	invert_selection = false,
-	invert_signs = false,
-	invert_tabline = false,
-	inverse = true, -- invert background for search, diffs, statuslines and errors
-	contrast = "", -- can be "hard", "soft" or empty string
-	palette_overrides = {},
-	overrides = {},
-	dim_inactive = false,
-	transparent_mode = true,
 })
-vim.cmd("colorscheme gruvbox")
-vim.cmd.colorscheme("gruvbox")
+require("rose-pine").setup({
+	styles = {
+		bold = true,
+		italic = false,
+		transparency = true,
+	},
+})
+vim.cmd("colorscheme rose-pine")

@@ -41,7 +41,6 @@ require("blink.cmp").setup({
 		-- <c-k>: Toggle signature help
 		--
 		-- See `:help blink-cmp-config-keymap` for defining your own keymap
-		preset = "enter",
 		["<C-j>"] = { "select_next", "fallback" },
 		["<C-k>"] = { "select_prev", "fallback" },
 

@@ -1,5 +1,5 @@
 {
-  "workbench.colorTheme": "Dark+",
+  "workbench.colorTheme": "Light+",
   "workbench.startupEditor": "none",
   "keyboard.dispatch": "keyCode",
   "window.titleBarStyle": "native",
@@ -77,6 +77,7 @@
     "<C-f>": false,
     "<C-p>": false,
     "<C-j>": false,
+    "<C-i>": false,
     "<C-b>": false,
     "<C-n>": false,
     "<C-h>": false,
@@ -100,7 +101,7 @@
     "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
   "editor.fontFamily": "'FiraCode Nerd Font Mono','AdwaitaMono Nerd Font','Droid Sans Mono', monospace",
-  "editor.fontSize": 12,
+  "editor.fontSize": 14,
   "[javascript]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
@@ -109,7 +110,25 @@
     "editor.defaultFormatter": "ms-python.black-formatter",
   },
   "[json]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
   "workbench.activityBar.compact": true,
+  "window.commandCenter": false,
+  "workbench.layoutControl.enabled": false,
+  "security.workspace.trust.enabled": false,
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 10,
+  "terminal.integrated.fontSize": 10,
+  "[javascriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "workbench.iconTheme": "vscode-icons",
+  "window.zoomPerWindow": false,
+  "window.zoomLevel": -2,
+  "extensions.ignoreRecommendations": true,
+  "git.openRepositoryInParentFolders": "always",
+  "explorer.compactFolders": false,
 }
