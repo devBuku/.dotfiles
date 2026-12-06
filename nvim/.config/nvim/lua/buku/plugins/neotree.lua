@@ -7,7 +7,7 @@ vim.pack.add({
 	"https://github.com/MunifTanjim/nui.nvim",
 })
 
-vim.keymap.set("n", "\\", "<Cmd>Neotree reveal right<CR>", { desc = "NeoTree reveal", silent = true })
+vim.keymap.set("n", "\\", "<Cmd>Neotree float<CR>", { desc = "NeoTree reveal", silent = true })
 
 require("neo-tree").setup({
 	filesystem = {
