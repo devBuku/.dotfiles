@@ -108,7 +108,7 @@ vim.api.nvim_create_autocmd("LspAttach", {
 ---@type table<string, vim.lsp.Config>
 local servers = {
 	clangd = {},
-	-- gopls = {},
+	gopls = {},
 	-- pyright = {},
 	-- rust_analyzer = {},
 	--
@@ -121,7 +121,7 @@ local servers = {
 	prismals = {},
 	-- black = {},
 	stylua = {}, -- Used to format Lua code
-	-- gofumpt = {},
+	gofumpt = {},
 	emmet_ls = {},
 	tailwindcss = {},
 	html = {},

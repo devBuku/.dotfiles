@@ -44,18 +44,7 @@ require("telescope").setup({
 	-- You can put your default mappings / updates / etc. in here
 	--  All the info you're looking for is in `:help telescope.setup()`
 	--
-	defaults = {
-		mappings = {
-			i = {
-				["<C-j>"] = "move_selection_next",
-				["<C-k>"] = "move_selection_previous",
-			},
-			n = {
-				["<C-j>"] = "move_selection_next",
-				["<C-k>"] = "move_selection_previous",
-			},
-		},
-	},
+	defaults = {},
 	-- pickers = {}
 	extensions = {
 		["ui-select"] = { require("telescope.themes").get_dropdown() },

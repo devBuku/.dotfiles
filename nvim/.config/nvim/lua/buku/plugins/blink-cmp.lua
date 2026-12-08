@@ -41,8 +41,6 @@ require("blink.cmp").setup({
 		-- <c-k>: Toggle signature help
 		--
 		-- See `:help blink-cmp-config-keymap` for defining your own keymap
-		["<C-j>"] = { "select_next", "fallback" },
-		["<C-k>"] = { "select_prev", "fallback" },
 		preset = "enter",
 
 		-- For more advanced Luasnip keymaps (e.g. selecting choice nodes, expansion) see:
