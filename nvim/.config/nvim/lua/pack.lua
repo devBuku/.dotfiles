@@ -50,6 +50,13 @@ vim.api.nvim_create_autocmd('PackChanged', {
       return
     end
 
+    if name == 'p5.nvim' then
+      -- Download the `p5d` dev-server daemon into ~/.local/bin. Doing this at
+      -- install/update time avoids the plugin trying to fetch it on startup.
+      if vim.fn.executable 'bash' == 1 then run_build(name, { 'bash', 'scripts/install-p5d.sh' }, ev.data.path) end
+      return
+    end
+
     if name == 'nvim-treesitter' then
       if not ev.data.active then vim.cmd.packadd 'nvim-treesitter' end
       vim.cmd 'TSUpdate'

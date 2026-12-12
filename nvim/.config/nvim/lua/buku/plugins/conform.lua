@@ -36,8 +36,8 @@ require("conform").setup({
 	},
 })
 
-vim.keymap.set({ "n", "v" }, "<leader>f", function()
-	require("conform").format({ async = true })
+vim.keymap.set({ "n", "v" }, "<C-I>", function()
+	require("conform").format({ async = true, lsp_format = "fallback" })
 end, { desc = "[F]ormat buffer" })
 
 -- vim: ts=2 sts=2 sw=2 et
